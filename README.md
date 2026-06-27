@@ -1,3 +1,14 @@
+
+---
+title: hrxxxxx
+emoji: 🏥
+colorFrom: blue
+colorTo: green
+sdk: docker
+pinned: false
+---
+
+
 # 🏥 Swasthya Setu — स्वास्थ्य सेतु
 
 ![CI](https://github.com/vaibhavr54/Swasthya-Setu-Multilingual-Medical-AI-Assistant/actions/workflows/ci.yml/badge.svg)
